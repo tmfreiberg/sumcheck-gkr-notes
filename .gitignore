@@ -45,6 +45,10 @@ excluded/
 /backup.txt
 /devnotes.txt
 
+# ---- Scratch ----
+# Temporary files at the repo root (commit messages and the like).
+/tmp/
+
 # ---- Update zips ----
 # Temporary archives, extracted in place and then deleted.
 /*-update-*.zip
